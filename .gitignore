@@ -1,0 +1,8 @@
+checkpoints/char_gpt_small.pt
+data/corpus_poetique_fr_extended.txt
+outputs/train_log_initialcheck.csv
+__pycache__/
+src/train.py
+src/test_model.py
+.DS_Store
+*.pyc
